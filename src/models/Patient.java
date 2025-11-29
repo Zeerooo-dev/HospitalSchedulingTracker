@@ -1,12 +1,12 @@
 package models;
-
+import java.util.ArrayList;
+import java.util.List;
 
 public class Patient {
     private String id;
     private String name;
     private String room;
-    private Medication[] medications = new Medication[50];
-    private int medCount = 0;
+    private List<Medication> medications = new ArrayList<>();
 
     public Patient(String id, String name, String room) {
         this.id = id;
@@ -17,12 +17,9 @@ public class Patient {
     public String getId() { return id; }
     public String getName() { return name; }
     public String getRoom() { return room; }
-    public Medication[] getMedications() { return medications; }
-    public int getMedCount() { return medCount; }
+    public List<Medication> getMedications() { return medications; }
 
     public void addMedication(Medication m) {
-        if (medCount < medications.length) {
-            medications[medCount++] = m;
-        }
+        medications.add(m);
     }
 }

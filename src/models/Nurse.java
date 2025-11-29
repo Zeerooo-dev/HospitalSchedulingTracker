@@ -1,4 +1,4 @@
-package models;
+/*package models;
 import java.util.Scanner;
 import system.HospitalSystem;
 
@@ -31,4 +31,4 @@ public class Nurse extends User {
         }
     }
 }
-
+*/
